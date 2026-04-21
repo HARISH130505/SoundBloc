@@ -1,5 +1,5 @@
 # SOUNDBLOC - Empowering Musicians, Redefining Music Ownership
-
+block of sound
 ## Hardhat Setup
 
 Try running some of the following tasks:
